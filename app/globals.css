@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{--brand:#1B2A4A;--ink:#16181D;--soft:#F6F7F9}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;color:var(--ink);background:#fff;font-family:Inter,system-ui,sans-serif} h1,h2,h3,h4{font-family:'Space Grotesk',Inter,sans-serif} a{text-decoration:none} button,input,textarea,select{font:inherit}.container-bz{width:min(1120px,calc(100% - 32px));margin:auto}.grid-bg{background-image:linear-gradient(rgba(27,42,74,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(27,42,74,.045) 1px,transparent 1px);background-size:32px 32px}.shadow-bz{box-shadow:0 20px 60px rgba(22,24,29,.08)}
