@@ -15,7 +15,7 @@ export default function Resumen() {
 
   const [copied, setCopied] = useState(false);
 
-  const alias = 'kevinmachado';
+  const alias = 'kevinmachado.';
   const titular = 'Kevin Machado';
   const deposit = 16000;
 
