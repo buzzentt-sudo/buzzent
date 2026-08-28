@@ -258,49 +258,6 @@ export default async function Home() {
           </div>
         </section>
 
-        {/* TRABAJOS */}
-        <section className="py-20" id="trabajos">
-          <div className="container-bz">
-            <Reveal>
-              <p className="text-xs font-bold tracking-[.2em] text-brand">
-                NUESTROS TRABAJOS
-              </p>
-
-              <h2 className="mt-3 text-4xl font-bold md:text-5xl">
-                Diseño que se nota.
-              </h2>
-
-              <p className="mt-4 text-sm text-slate-600">
-                Ejemplos visuales de portfolio — reemplazá estas muestras por
-                tus trabajos reales.
-              </p>
-            </Reveal>
-
-            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-              {works.map(([name, type, img], i) => (
-                <Reveal key={name} delay={i * 0.04}>
-                  <div className="group relative aspect-[4/3] overflow-hidden rounded-3xl">
-                    <img
-                      src={img}
-                      alt={name}
-                      className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
-                    />
-
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 transition group-hover:opacity-100" />
-
-                    <div className="absolute bottom-0 left-0 right-0 translate-y-3 p-6 text-white opacity-0 transition group-hover:translate-y-0 group-hover:opacity-100">
-                      <div className="font-bold">{name}</div>
-
-                      <div className="mt-1 text-sm text-white/70">
-                        {type}
-                      </div>
-                    </div>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
 
         {/* PROCESO */}
         <section className="bg-brand py-20 text-white" id="proceso">
